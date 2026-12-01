@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.cadenzova/cadenzova",
+  "title": "Cadenzova",
+  "description": "Plan, write, schedule and measure social posts for your brand, with your approval.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cadenzova.com/features/ai-agents",
+  "repository": {
+    "url": "https://github.com/cadenzova/cadenzova-claude-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cadenzova.com/mcp"
+    }
+  ]
+}
