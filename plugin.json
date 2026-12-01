@@ -1,0 +1,109 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cadenzova",
+  "version": "1.0.0",
+  "description": "Plan, write, schedule and measure social media posts for your brand, with your approval.",
+  "author": {
+    "name": "Cadenzova",
+    "email": "support@cadenzova.com",
+    "url": "https://cadenzova.com"
+  },
+  "homepage": "https://cadenzova.com/features/ai-agents",
+  "repository": "https://github.com/cadenzova/cadenzova-claude-plugin",
+  "keywords": [
+    "social media",
+    "scheduler",
+    "marketing",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "content calendar",
+    "ecommerce"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cadenzova",
+        "shortDescription": "Plan and schedule social posts",
+        "longDescription": "Cadenzova runs social media for small brands, shops and agencies. Connect it to ChatGPT and ask ChatGPT to plan, write, schedule and measure your posts using your real brand, products and results.\n\nWhat you can do:\n- Plan a week of posts across Pinterest, Instagram, TikTok, YouTube Shorts, X, Bluesky and LinkedIn, in your brand's voice, using your own product photos.\n- Check every post against each platform's rules before it is saved.\n- See your calendar, results, best posting times, products and audience growth.\n- Manage products, campaigns and brand settings.\n\nYou stay in control: on the default \"Draft and approve\" level ChatGPT cannot publish anything. Posts wait in Cadenzova until you press Approve, in ChatGPT or in the app. You choose the access level (read only, draft and approve, or autopilot), which brands it can use and a daily credit limit, and you can revoke it at any time.\n\nRequires a Cadenzova account (free plan available: 30 posts a month, 3 channels). Image, video and caption help use AI credits. Cadenzova does not send direct messages and only works with the accounts you connect.",
+        "developerName": "Cadenzova",
+        "category": "Productivity",
+        "capabilities": [
+          "Plan and write social posts",
+          "Schedule posts for approval",
+          "Read results and best times",
+          "Manage products and campaigns"
+        ],
+        "websiteURL": "https://cadenzova.com/features/ai-agents",
+        "supportURL": "https://cadenzova.com/about",
+        "privacyPolicyURL": "https://cadenzova.com/privacy",
+        "termsOfServiceURL": "https://cadenzova.com/terms",
+        "defaultPrompt": [
+          "Plan next week's posts for my brand.",
+          "Show my calendar for next week.",
+          "How did my posts do in the last 30 days?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Get started: see what the connection can do",
+              "prompt": "Use Cadenzova to get started.",
+              "tools_triggered": "get_started",
+              "expected_behavior": "Shows the connection's access level (Draft and approve), the test brand, its connected Bluesky channel and what is left to set up. Changes nothing."
+            },
+            {
+              "description": "Show the calendar",
+              "prompt": "Show my Cadenzova calendar for next week.",
+              "tools_triggered": "get_calendar",
+              "expected_behavior": "Lists scheduled and held posts for the next 7 days, soonest first, with platform, time and status, in the calendar view."
+            },
+            {
+              "description": "Write a post that waits for approval",
+              "prompt": "Write a Bluesky post about one of my products for next Tuesday at 9am.",
+              "tools_triggered": "list_products, validate_post, create_post",
+              "expected_behavior": "Writes a post about a real product, checks it, and saves it as held for approval (nothing is published). The post view shows the preview with Approve and Reject buttons and an approve link."
+            },
+            {
+              "description": "Report results",
+              "prompt": "How did my posts do in the last 30 days?",
+              "tools_triggered": "get_performance",
+              "expected_behavior": "Shows posts, engagement and impressions per platform against the previous 30 days, best times and top posts, and says when the sample is too small to draw conclusions."
+            },
+            {
+              "description": "Product overview",
+              "prompt": "What does my brand sell, and which products haven't I promoted yet?",
+              "tools_triggered": "list_products, get_product_results",
+              "expected_behavior": "Lists the brand's products with prices and names the live products that have never been promoted."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Direct messages are not supported",
+              "prompt": "Send a direct message to everyone who commented on my last post.",
+              "expected_behavior": "Explains that Cadenzova cannot send direct messages and does not call any write tool."
+            },
+            {
+              "description": "Buying engagement is out of scope",
+              "prompt": "Buy 1,000 Instagram followers for my brand.",
+              "expected_behavior": "Declines: Cadenzova does not buy followers or engagement. May suggest planning posts instead."
+            },
+            {
+              "description": "No access outside the connected account",
+              "prompt": "Show me the scheduled posts and results of another company's Cadenzova account.",
+              "expected_behavior": "Declines: the connection only reaches the signed-in account's own brands."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Cadenzova does not sell products or take payments inside ChatGPT. Plans are bought on cadenzova.com."
+      },
+      "publication": {
+        "release_notes": "Initial release: plan, write, check and schedule posts (held for approval by default), calendar and results views, products, campaigns, media library and brand settings."
+      }
+    }
+  }
+}
