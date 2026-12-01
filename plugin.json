@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cadenzova",
-  "version": "1.0.0",
-  "description": "Plan, write, schedule and measure social media posts for your brand, with your approval.",
+  "version": "1.0.1",
+  "description": "Social media scheduler: plan, write, check and schedule posts for your brand, and see how they performed.",
   "author": {
     "name": "Cadenzova",
     "email": "support@cadenzova.com",
@@ -25,7 +25,7 @@
       "interface": {
         "displayName": "Cadenzova",
         "shortDescription": "Plan and schedule social posts",
-        "longDescription": "Cadenzova runs social media for small brands, shops and agencies. Connect it to ChatGPT and ask ChatGPT to plan, write, schedule and measure your posts using your real brand, products and results.\n\nWhat you can do:\n- Plan a week of posts across Pinterest, Instagram, TikTok, YouTube Shorts, X, Bluesky and LinkedIn, in your brand's voice, using your own product photos.\n- Check every post against each platform's rules before it is saved.\n- See your calendar, results, best posting times, products and audience growth.\n- Manage products, campaigns and brand settings.\n\nYou stay in control: on the default \"Draft and approve\" level ChatGPT cannot publish anything. Posts wait in Cadenzova until you press Approve, in ChatGPT or in the app. You choose the access level (read only, draft and approve, or autopilot), which brands it can use and a daily credit limit, and you can revoke it at any time.\n\nRequires a Cadenzova account (free plan available: 30 posts a month, 3 channels). Image, video and caption help use AI credits. Cadenzova does not send direct messages and only works with the accounts you connect.",
+        "longDescription": "Cadenzova is a social media scheduler. This plugin lets ChatGPT plan, write, check and schedule social media posts for your brand, and report how they performed, using the brand, products, calendar and results stored in your Cadenzova account.\n\nWhat it does:\n- Plans a week of posts for Pinterest, Instagram, TikTok, YouTube Shorts, X, Bluesky and LinkedIn in your brand's voice, using your own product photos.\n- Checks every post against each platform's rules before saving it.\n- Shows your content calendar, post results, best posting times and audience growth.\n- Keeps your product catalogue, campaigns and brand settings up to date.\n\nWho it is for: small businesses, online shops, creators and agencies who manage their own social media accounts.\n\nYou stay in control: on the default \"Draft and approve\" access level ChatGPT cannot publish anything. Posts wait until you press Approve, in ChatGPT or in Cadenzova. You choose the access level (read only, draft and approve, or autopilot), which brands it can use and a daily usage limit, and you can disconnect it at any time.\n\nLimitations: it needs a Cadenzova account and works only with the social accounts you have connected there. It does not send direct messages, buy followers or access other people's accounts.",
         "developerName": "Cadenzova",
         "category": "Productivity",
         "capabilities": [
@@ -99,10 +99,10 @@
           ]
         },
         "commerce": false,
-        "commerce_description": "Cadenzova does not sell products or take payments inside ChatGPT. Plans are bought on cadenzova.com."
+        "commerce_description": "Cadenzova does not sell anything or take payments inside ChatGPT."
       },
       "publication": {
-        "release_notes": "Initial release: plan, write, check and schedule posts (held for approval by default), calendar and results views, products, campaigns, media library and brand settings."
+        "release_notes": "1.0.1: clearer description of what the plugin does; no functional changes. Includes post planning, checking and scheduling (held for approval by default), calendar and results views, products, campaigns, media library and brand settings."
       }
     }
   }
