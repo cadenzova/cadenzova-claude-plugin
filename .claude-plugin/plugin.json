@@ -1,12 +1,13 @@
 {
   "name": "cadenzova",
-  "version": "1.0.0",
-  "description": "Plan, write, schedule and measure your social media with Cadenzova from Claude Code. Posts wait for your approval.",
+  "version": "1.0.1",
+  "description": "Let your AI plan, write, schedule and measure your social media, with your approval.",
   "author": {
     "name": "Cadenzova",
     "url": "https://cadenzova.com"
   },
   "homepage": "https://cadenzova.com/features/ai-agents",
+  "repository": "https://github.com/cadenzova/cadenzova-claude-plugin",
   "keywords": [
     "social media",
     "marketing",
@@ -16,5 +17,5 @@
     "tiktok",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://www.cadenzova.com/privacy"
+  "privacyPolicyUrl": "https://cadenzova.com/privacy"
 }
