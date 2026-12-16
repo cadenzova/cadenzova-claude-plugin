@@ -2,8 +2,8 @@
 
 Let your AI plan, write, schedule and measure your social media, with your approval.
 
-Cadenzova connects Claude to your Cadenzova account (MCP server at `https://mcp.cadenzova.com/mcp`, run by
-Cadenzova). Claude reads your brand, products, calendar and results, writes and checks posts for Pinterest,
+Cadenzova connects Claude to your Cadenzova account (MCP server at `https://mcp.cadenzova.com/claude/mcp`,
+run by Cadenzova). Claude reads your brand, products, calendar and results, writes and checks posts for Pinterest,
 Instagram, TikTok, YouTube Shorts, X, Bluesky and LinkedIn, and schedules them. Posts wait for your approval
 unless you choose Autopilot.
 
@@ -17,11 +17,13 @@ request to another AI model, which writes the answer instead of Claude:
 | `suggest_captions` | Writes one caption per platform from your draft or image | Claude Sonnet | Anthropic, called by Cadenzova |
 | `ask_strategist` | Answers your question about the brand's results and what to post next | Claude Sonnet | Anthropic, called by Cadenzova |
 | `import_product` | Reads a product page and drafts the product's name and description | Claude Haiku | Anthropic, called by Cadenzova |
-| `generate_image` | Makes one image from your description | Grok Imagine, or GPT Image (gpt-image-1) as fallback | xAI or OpenAI, called by Cadenzova |
 
 Cadenzova (cadenzova.com) runs the server and makes these calls with its own API keys; the providers process
 the request under their API terms and Cadenzova's privacy policy (https://cadenzova.com/privacy). These tools
 use AI credits from your Cadenzova plan.
+
+This server does not generate images, video or audio with AI models. Images in posts are your own photos,
+uploads or Pinterest layouts made from them.
 
 ## Skills
 
@@ -43,7 +45,7 @@ Then run `/mcp`, choose `cadenzova`, and sign in with your Cadenzova account. On
 Without the plugin, the server alone:
 
 ```bash
-claude mcp add --scope user --transport http cadenzova https://mcp.cadenzova.com/mcp
+claude mcp add --scope user --transport http cadenzova https://mcp.cadenzova.com/claude/mcp
 ```
 
 ## What it contains
